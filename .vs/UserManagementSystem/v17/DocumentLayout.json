@@ -1,0 +1,309 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "A:\\UserManagementSystem\\UserManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{76CD7CA8-9E12-4A03-94A5-621BA2A257CD}|UserManagement.Common\\UserManagement.Common.csproj|a:\\usermanagementsystem\\usermanagementsystem\\usermanagement.common\\configurations\\mongosettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76CD7CA8-9E12-4A03-94A5-621BA2A257CD}|UserManagement.Common\\UserManagement.Common.csproj|solutionrelative:usermanagement.common\\configurations\\mongosettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76CD7CA8-9E12-4A03-94A5-621BA2A257CD}|UserManagement.Common\\UserManagement.Common.csproj|a:\\usermanagementsystem\\usermanagementsystem\\usermanagement.common\\helpers\\datetimehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76CD7CA8-9E12-4A03-94A5-621BA2A257CD}|UserManagement.Common\\UserManagement.Common.csproj|solutionrelative:usermanagement.common\\helpers\\datetimehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76CD7CA8-9E12-4A03-94A5-621BA2A257CD}|UserManagement.Common\\UserManagement.Common.csproj|a:\\usermanagementsystem\\usermanagementsystem\\usermanagement.common\\constants\\errormessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76CD7CA8-9E12-4A03-94A5-621BA2A257CD}|UserManagement.Common\\UserManagement.Common.csproj|solutionrelative:usermanagement.common\\constants\\errormessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76CD7CA8-9E12-4A03-94A5-621BA2A257CD}|UserManagement.Common\\UserManagement.Common.csproj|a:\\usermanagementsystem\\usermanagementsystem\\usermanagement.common\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76CD7CA8-9E12-4A03-94A5-621BA2A257CD}|UserManagement.Common\\UserManagement.Common.csproj|solutionrelative:usermanagement.common\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{963FB4EB-48E6-42F9-A4D9-7FF0172A8969}|UserManagement.Infrastructure\\UserManagement.Infrastructure.csproj|a:\\usermanagementsystem\\usermanagementsystem\\usermanagement.infrastructure\\dbcontext\\mongodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{963FB4EB-48E6-42F9-A4D9-7FF0172A8969}|UserManagement.Infrastructure\\UserManagement.Infrastructure.csproj|solutionrelative:usermanagement.infrastructure\\dbcontext\\mongodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{963FB4EB-48E6-42F9-A4D9-7FF0172A8969}|UserManagement.Infrastructure\\UserManagement.Infrastructure.csproj|a:\\usermanagementsystem\\usermanagementsystem\\usermanagement.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{963FB4EB-48E6-42F9-A4D9-7FF0172A8969}|UserManagement.Infrastructure\\UserManagement.Infrastructure.csproj|solutionrelative:usermanagement.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{963FB4EB-48E6-42F9-A4D9-7FF0172A8969}|UserManagement.Infrastructure\\UserManagement.Infrastructure.csproj|a:\\usermanagementsystem\\usermanagementsystem\\usermanagement.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{963FB4EB-48E6-42F9-A4D9-7FF0172A8969}|UserManagement.Infrastructure\\UserManagement.Infrastructure.csproj|solutionrelative:usermanagement.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87EBE06C-6541-4220-BBD0-D946095E735F}|UserManagement.Business\\UserManagement.Business.csproj|a:\\usermanagementsystem\\usermanagementsystem\\usermanagement.business\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87EBE06C-6541-4220-BBD0-D946095E735F}|UserManagement.Business\\UserManagement.Business.csproj|solutionrelative:usermanagement.business\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87EBE06C-6541-4220-BBD0-D946095E735F}|UserManagement.Business\\UserManagement.Business.csproj|a:\\usermanagementsystem\\usermanagementsystem\\usermanagement.business\\validators\\uservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87EBE06C-6541-4220-BBD0-D946095E735F}|UserManagement.Business\\UserManagement.Business.csproj|solutionrelative:usermanagement.business\\validators\\uservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87EBE06C-6541-4220-BBD0-D946095E735F}|UserManagement.Business\\UserManagement.Business.csproj|a:\\usermanagementsystem\\usermanagementsystem\\usermanagement.business\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87EBE06C-6541-4220-BBD0-D946095E735F}|UserManagement.Business\\UserManagement.Business.csproj|solutionrelative:usermanagement.business\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3639EBF-A4C5-456F-B8CA-96331A3A3086}|UserManagement.Contracts\\UserManagement.Contracts.csproj|a:\\usermanagementsystem\\usermanagementsystem\\usermanagement.contracts\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3639EBF-A4C5-456F-B8CA-96331A3A3086}|UserManagement.Contracts\\UserManagement.Contracts.csproj|solutionrelative:usermanagement.contracts\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3639EBF-A4C5-456F-B8CA-96331A3A3086}|UserManagement.Contracts\\UserManagement.Contracts.csproj|a:\\usermanagementsystem\\usermanagementsystem\\usermanagement.contracts\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3639EBF-A4C5-456F-B8CA-96331A3A3086}|UserManagement.Contracts\\UserManagement.Contracts.csproj|solutionrelative:usermanagement.contracts\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3639EBF-A4C5-456F-B8CA-96331A3A3086}|UserManagement.Contracts\\UserManagement.Contracts.csproj|a:\\usermanagementsystem\\usermanagementsystem\\usermanagement.contracts\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3639EBF-A4C5-456F-B8CA-96331A3A3086}|UserManagement.Contracts\\UserManagement.Contracts.csproj|solutionrelative:usermanagement.contracts\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2947386D-4128-4703-9114-A7DC98EB18A6}|UserManagement.Models\\UserManagement.Models.csproj|a:\\usermanagementsystem\\usermanagementsystem\\usermanagement.models\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2947386D-4128-4703-9114-A7DC98EB18A6}|UserManagement.Models\\UserManagement.Models.csproj|solutionrelative:usermanagement.models\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2947386D-4128-4703-9114-A7DC98EB18A6}|UserManagement.Models\\UserManagement.Models.csproj|a:\\usermanagementsystem\\usermanagementsystem\\usermanagement.models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2947386D-4128-4703-9114-A7DC98EB18A6}|UserManagement.Models\\UserManagement.Models.csproj|solutionrelative:usermanagement.models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD167D8-E654-4240-B9EA-D2921201BD5F}|UserManagementSystem\\UserManagement.API.csproj|a:\\usermanagementsystem\\usermanagementsystem\\usermanagementsystem\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AD167D8-E654-4240-B9EA-D2921201BD5F}|UserManagementSystem\\UserManagement.API.csproj|solutionrelative:usermanagementsystem\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2947386D-4128-4703-9114-A7DC98EB18A6}|UserManagement.Models\\UserManagement.Models.csproj|a:\\usermanagementsystem\\usermanagementsystem\\usermanagement.models\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2947386D-4128-4703-9114-A7DC98EB18A6}|UserManagement.Models\\UserManagement.Models.csproj|solutionrelative:usermanagement.models\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MongoSettings.cs",
+              "DocumentMoniker": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Common\\Configurations\\MongoSettings.cs",
+              "RelativeDocumentMoniker": "UserManagement.Common\\Configurations\\MongoSettings.cs",
+              "ToolTip": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Common\\Configurations\\MongoSettings.cs",
+              "RelativeToolTip": "UserManagement.Common\\Configurations\\MongoSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:52:34.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DateTimeHelper.cs",
+              "DocumentMoniker": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Common\\Helpers\\DateTimeHelper.cs",
+              "RelativeDocumentMoniker": "UserManagement.Common\\Helpers\\DateTimeHelper.cs",
+              "ToolTip": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Common\\Helpers\\DateTimeHelper.cs",
+              "RelativeToolTip": "UserManagement.Common\\Helpers\\DateTimeHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:52:27.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ErrorMessages.cs",
+              "DocumentMoniker": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Common\\Constants\\ErrorMessages.cs",
+              "RelativeDocumentMoniker": "UserManagement.Common\\Constants\\ErrorMessages.cs",
+              "ToolTip": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Common\\Constants\\ErrorMessages.cs",
+              "RelativeToolTip": "UserManagement.Common\\Constants\\ErrorMessages.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:52:03.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Common\\Class1.cs",
+              "RelativeDocumentMoniker": "UserManagement.Common\\Class1.cs",
+              "ToolTip": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Common\\Class1.cs",
+              "RelativeToolTip": "UserManagement.Common\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:51:28.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MongoDbContext.cs",
+              "DocumentMoniker": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Infrastructure\\DbContext\\MongoDbContext.cs",
+              "RelativeDocumentMoniker": "UserManagement.Infrastructure\\DbContext\\MongoDbContext.cs",
+              "ToolTip": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Infrastructure\\DbContext\\MongoDbContext.cs",
+              "RelativeToolTip": "UserManagement.Infrastructure\\DbContext\\MongoDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:50:37.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "UserManagement.Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "UserManagement.Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:50:27.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "UserManagement.Infrastructure\\Class1.cs",
+              "ToolTip": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "UserManagement.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:49:59.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Business\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "UserManagement.Business\\Services\\UserService.cs",
+              "ToolTip": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Business\\Services\\UserService.cs",
+              "RelativeToolTip": "UserManagement.Business\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:49:17.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserValidator.cs",
+              "DocumentMoniker": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Business\\Validators\\UserValidator.cs",
+              "RelativeDocumentMoniker": "UserManagement.Business\\Validators\\UserValidator.cs",
+              "ToolTip": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Business\\Validators\\UserValidator.cs",
+              "RelativeToolTip": "UserManagement.Business\\Validators\\UserValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:49:07.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Business\\Class1.cs",
+              "RelativeDocumentMoniker": "UserManagement.Business\\Class1.cs",
+              "ToolTip": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Business\\Class1.cs",
+              "RelativeToolTip": "UserManagement.Business\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:48:42.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Contracts\\Services\\IUserService.cs",
+              "RelativeDocumentMoniker": "UserManagement.Contracts\\Services\\IUserService.cs",
+              "ToolTip": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Contracts\\Services\\IUserService.cs",
+              "RelativeToolTip": "UserManagement.Contracts\\Services\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:47:55.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Contracts\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "UserManagement.Contracts\\Repositories\\IUserRepository.cs",
+              "ToolTip": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Contracts\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "UserManagement.Contracts\\Repositories\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:47:45.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Contracts\\Class1.cs",
+              "RelativeDocumentMoniker": "UserManagement.Contracts\\Class1.cs",
+              "ToolTip": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Contracts\\Class1.cs",
+              "RelativeToolTip": "UserManagement.Contracts\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:47:12.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Models\\Enums\\UserRole.cs",
+              "RelativeDocumentMoniker": "UserManagement.Models\\Enums\\UserRole.cs",
+              "ToolTip": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Models\\Enums\\UserRole.cs",
+              "RelativeToolTip": "UserManagement.Models\\Enums\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:45:55.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "User.cs",
+              "DocumentMoniker": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Models\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "UserManagement.Models\\Entities\\User.cs",
+              "ToolTip": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Models\\Entities\\User.cs",
+              "RelativeToolTip": "UserManagement.Models\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:45:47.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagementSystem\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "UserManagementSystem\\Controllers\\UserController.cs",
+              "ToolTip": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagementSystem\\Controllers\\UserController.cs",
+              "RelativeToolTip": "UserManagementSystem\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:44:50.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Models\\Class1.cs",
+              "RelativeDocumentMoniker": "UserManagement.Models\\Class1.cs",
+              "ToolTip": "A:\\UserManagementSystem\\UserManagementSystem\\UserManagement.Models\\Class1.cs",
+              "RelativeToolTip": "UserManagement.Models\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:43:44.394Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
